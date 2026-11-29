@@ -36,12 +36,7 @@ function formatMoney($amount) {
 function formatDate($d) {
     return date('d M Y, h:i A', strtotime($d));
 }
-function or
-    
-    
-        
-    
-    
+function o
 
 
 
