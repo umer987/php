@@ -34,7 +34,7 @@ function formatMoney($amount) {
     return 'Rs. ' . number_format($amount, 2);
 }
 function formatDate($d) {
-    return date('d M Y, h:i A', strto
+    return date('d M Y, h:i A', strt
 
 
 
